@@ -254,5 +254,21 @@
     "theme": ["#0b0f2a", "#ff2bd6"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-monsters",
+    "icon": "img/monsters.png",
+    "name": { "en": "Elemental Monsters", "da": "Elementmonstre" },
+    "summary": {
+      "en": "Four block tall monsters of rock, lava, earth, water, air and fire, and two demons from the Nether – each as big as a werewolf and each with its own power: stone armour, burning blows, ground slams, soaking waves, gusts that throw you into the air, fireballs, a deafening roar and teleporting. Every one drops its own trophy.",
+      "da": "Fire blokke høje monstre af sten, lava, jord, vand, luft og ild og to dæmoner fra Nether – hver lige så stor som en varulv og hver med sin egen kraft: stenpanser, brændende slag, jordskælv, gennemblødende bølger, vindstød der kaster dig op i luften, ildkugler, et øredøvende brøl og teleportering. Hver af dem efterlader sit eget trofæ."
+    },
+    "highlights": {
+      "en": ["8 monsters", "Elemental powers", "Two demons"],
+      "da": ["8 monstre", "Elementkræfter", "To dæmoner"]
+    },
+    "theme": ["#12080a", "#8a2c12"],
+    "site": true,
+    "danish": true
   }
 ]
