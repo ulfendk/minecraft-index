@@ -270,5 +270,21 @@
     "theme": ["#12080a", "#8a2c12"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-star-knights",
+    "icon": "img/star-knights.png",
+    "name": { "en": "Star Knights", "da": "Stjerneriddere" },
+    "summary": {
+      "en": "Laser swords in six colours that you ignite and put out, blasters, kinetic and storm relics, trooper armour and a speeder bike – and fifteen beings from far-off worlds: knights of light and shade, troopers and battle bots in squads, a jet-pack bounty hunter, desert raiders and scavengers, a tiny swamp sage, forest tribes, a giant slug baron and a cave beast. Befriend a Dome Bot, a Butler Bot or a shaggy Grawl, and turn blaster bolts aside with your blade.",
+      "da": "Lasersværd i seks farver, som du tænder og slukker, blastere, kinetiske relikvier og stormrelikvier, soldaterrustning og en svævecykel – og femten væsener fra fjerne verdener: riddere af lys og skygge, soldater og kamprobotter i grupper, en dusørjæger med jetpack, ørkenplyndrere og samlere, en lillebitte sumpvismand, skovstammer, en kæmpe sneglebaron og et hulemonster. Bliv venner med en kuppelrobot, en butlerrobot eller en lodden grawl, og afbøj blasterskud med din klinge."
+    },
+    "highlights": {
+      "en": ["Laser swords", "15 beings", "Speeder bike"],
+      "da": ["Lasersværd", "15 væsener", "Svævecykel"]
+    },
+    "theme": ["#04050e", "#2a2458"],
+    "site": true,
+    "danish": true
   }
 ]
