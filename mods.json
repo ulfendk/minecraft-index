@@ -286,5 +286,21 @@
     "theme": ["#04050e", "#2a2458"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-pirates",
+    "icon": "img/pirates.png",
+    "name": { "en": "Pirates", "da": "Pirater" },
+    "summary": {
+      "en": "Sail a rowboat, a sloop or a three-masted galleon with the wind and fire broadsides, set up cannons, fly the Jolly Roger, fight pirate crews with a cutlass and a flintlock, wear a tricorne, tame a parrot that rides on your shoulder, raid pirate camps and ships at anchor, and follow a treasure map to buried treasure.",
+      "da": "Sejl en robåd, en slup eller en tremastet galleon med vinden og affyr bredsider, stil kanoner op, hejs Jolly Roger, kæmp mod piratbesætninger med huggert og flintlås, bær trekantet hat, tæm en papegøje, der sidder på din skulder, plyndr piratlejre og skibe for anker, og følg et skattekort til en begravet skat."
+    },
+    "highlights": {
+      "en": ["Ships & broadsides", "Pirate crews", "Buried treasure"],
+      "da": ["Skibe og bredsider", "Piratbesætninger", "Begravede skatte"]
+    },
+    "theme": ["#1a2a5a", "#c8506a"],
+    "site": true,
+    "danish": true
   }
 ]

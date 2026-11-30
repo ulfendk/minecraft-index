@@ -21,6 +21,7 @@ The index of our Minecraft add-ons and mods: **https://ulfendk.github.io/minecra
 | Laser Tag | [minecraft-laser-tag](https://github.com/ulfendk/minecraft-laser-tag) |
 | Elemental Monsters | [minecraft-monsters](https://github.com/ulfendk/minecraft-monsters) |
 | Star Knights | [minecraft-star-knights](https://github.com/ulfendk/minecraft-star-knights) |
+| Pirates | [minecraft-pirates](https://github.com/ulfendk/minecraft-pirates) |
 
 ## Adding a mod
 1. Add an entry to `mods.json` (name, summary and highlights in English and Danish, the repo, a banner gradient, and whether the mod has its own Pages site yet).
