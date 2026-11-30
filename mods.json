@@ -302,5 +302,21 @@
     "theme": ["#1a2a5a", "#c8506a"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-mechatronics",
+    "icon": "img/mechatronics.png",
+    "name": { "en": "Mechatronics", "da": "Mekatronik" },
+    "summary": {
+      "en": "Hinges, turntables and linear actuators that move whatever you build: drawbridges, lifts, secret doors, windmills. Run them with redstone, controllers, sensors and remotes, ride along on moving parts, and build a giant shark that snaps its jaws shut when you walk into its mouth.",
+      "da": "Hængsler, drejeskiver og lineære aktuatorer, der flytter det, du bygger: vindebroer, elevatorer, hemmelige døre, vindmøller. Styr dem med redstone, styreenheder, sensorer og fjernbetjeninger, kør med på de bevægelige dele, og byg en kæmpehaj, der smækker kæberne i, når du går ind i gabet."
+    },
+    "highlights": {
+      "en": ["Blocks that move", "Controllers & sensors", "Shark that bites"],
+      "da": ["Blokke der bevæger sig", "Styreenheder og sensorer", "Haj der bider"]
+    },
+    "theme": ["#0d3b66", "#e8731c"],
+    "site": true,
+    "danish": true
   }
 ]

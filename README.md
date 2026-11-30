@@ -22,6 +22,7 @@ The index of our Minecraft add-ons and mods: **https://ulfendk.github.io/minecra
 | Elemental Monsters | [minecraft-monsters](https://github.com/ulfendk/minecraft-monsters) |
 | Star Knights | [minecraft-star-knights](https://github.com/ulfendk/minecraft-star-knights) |
 | Pirates | [minecraft-pirates](https://github.com/ulfendk/minecraft-pirates) |
+| Mechatronics | [minecraft-mechatronics](https://github.com/ulfendk/minecraft-mechatronics) |
 
 ## Adding a mod
 1. Add an entry to `mods.json` (name, summary and highlights in English and Danish, the repo, a banner gradient, and whether the mod has its own Pages site yet).
