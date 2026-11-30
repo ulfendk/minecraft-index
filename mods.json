@@ -318,5 +318,21 @@
     "theme": ["#0d3b66", "#e8731c"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-christmas",
+    "icon": "img/christmas.png",
+    "name": { "en": "Christmas", "da": "Jul" },
+    "summary": {
+      "en": "Santa Claus and his flying sleigh, Santa's toy factory at the North Pole, reindeer and Rudolph, Danish nisser and nisse girls who live behind little doors in the trees and rocks, holly, gingerbread houses with gingerbread men, presents and Christmas food.",
+      "da": "Julemanden og hans flyvende kane, Julemandens legetøjsfabrik i Grønland, rensdyr og Rudolf, nisser og nissepiger, der bor bag små døre i træer og klipper, kristtjørn, honningkagehuse med honningkagemænd, gaver og julemad."
+    },
+    "highlights": {
+      "en": ["Flying sleigh", "Toy factory", "Nisse doors"],
+      "da": ["Flyvende kane", "Legetøjsfabrik", "Nissedøre"]
+    },
+    "theme": ["#7a0f1c", "#1f5a2e"],
+    "site": true,
+    "danish": true
   }
 ]
