@@ -350,5 +350,21 @@
     "theme": ["#16263e", "#a8161c"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-medieval",
+    "icon": "img/medieval.png",
+    "name": { "en": "Knights & Castles", "da": "Riddere og borge" },
+    "summary": {
+      "en": "Stone castles with a King on his throne and a Princess in her tower, knights in shining armour to win with gold, Black Knights and their raiders with fire arrows, warhorses with barding and lances, swords and plate armour, and trebuchets and catapults that knock holes in the walls.",
+      "da": "Stenborge med en konge på tronen og en prinsesse i sit tårn, riddere i skinnende rustning, der kan vindes med guld, sorte riddere og deres røvere med brandpile, krigsheste med dækken og lanser, sværd og rustninger og blider og katapulter, der skyder huller i murene."
+    },
+    "highlights": {
+      "en": ["Stone castles", "Trebuchets", "Warhorses"],
+      "da": ["Stenborge", "Blider", "Krigsheste"]
+    },
+    "theme": ["#2a48a8", "#c8961e"],
+    "site": true,
+    "danish": true
   }
 ]

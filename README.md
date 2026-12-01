@@ -25,6 +25,7 @@ The index of our Minecraft add-ons and mods: **https://ulfendk.github.io/minecra
 | Mechatronics | [minecraft-mechatronics](https://github.com/ulfendk/minecraft-mechatronics) |
 | Christmas | [minecraft-christmas](https://github.com/ulfendk/minecraft-christmas) |
 | Vikings | [minecraft-vikings](https://github.com/ulfendk/minecraft-vikings) |
+| Knights & Castles | [minecraft-medieval](https://github.com/ulfendk/minecraft-medieval) |
 
 ## Adding a mod
 1. Add an entry to `mods.json` (name, summary and highlights in English and Danish, the repo, a banner gradient, and whether the mod has its own Pages site yet).
