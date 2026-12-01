@@ -308,12 +308,12 @@
     "icon": "img/mechatronics.png",
     "name": { "en": "Mechatronics", "da": "Mekatronik" },
     "summary": {
-      "en": "Hinges, turntables and linear actuators that move whatever you build: drawbridges, lifts, secret doors, windmills. Run them with redstone, controllers, sensors and remotes, ride along on moving parts, and build a giant shark that snaps its jaws shut when you walk into its mouth.",
-      "da": "Hængsler, drejeskiver og lineære aktuatorer, der flytter det, du bygger: vindebroer, elevatorer, hemmelige døre, vindmøller. Styr dem med redstone, styreenheder, sensorer og fjernbetjeninger, kør med på de bevægelige dele, og byg en kæmpehaj, der smækker kæberne i, når du går ind i gabet."
+      "en": "Hinges, turntables and linear actuators that move whatever you build: drawbridges, lifts, secret doors, windmills. Run them with redstone, controllers, sensors and remotes, ride along on moving parts, or start from eight ready-made kits: a shark that bites, a drawbridge, a swing bridge, an elevator, a windmill, a carousel, a flapping dragon and a secret vault.",
+      "da": "Hængsler, drejeskiver og lineære aktuatorer, der flytter det, du bygger: vindebroer, elevatorer, hemmelige døre, vindmøller. Styr dem med redstone, styreenheder, sensorer og fjernbetjeninger, kør med på de bevægelige dele, eller start med otte færdige byggesæt: en haj, der bider, en vindebro, en svingbro, en elevator, en vindmølle, en karrusel, en baskende drage og en hemmelig boks."
     },
     "highlights": {
-      "en": ["Blocks that move", "Controllers & sensors", "Shark that bites"],
-      "da": ["Blokke der bevæger sig", "Styreenheder og sensorer", "Haj der bider"]
+      "en": ["Blocks that move", "Controllers & sensors", "8 ready-made kits"],
+      "da": ["Blokke der bevæger sig", "Styreenheder og sensorer", "8 færdige byggesæt"]
     },
     "theme": ["#0d3b66", "#e8731c"],
     "site": true,
