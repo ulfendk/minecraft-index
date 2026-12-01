@@ -340,12 +340,12 @@
     "icon": "img/vikings.png",
     "name": { "en": "Vikings", "da": "Vikinger" },
     "summary": {
-      "en": "Longships with a dragon on the prow, knarrs and færings that sail by the wind, painted round shields that really block, bearded axes and Dane axes, warriors and shieldmaidens to hire with hacksilver, raiders and berserkers who come ashore at night, draugr in burial mounds, and the Jarl in his Trelleborg-style ring fortress.",
-      "da": "Langskibe med drage i stævnen, knarrer og færinger, der sejler for vinden, malede rundskjolde, der virkelig parerer, skægøkser og daneøkser, krigere og skjoldmøer at hyre for hugsølv, plyndrere og bersærker, der går i land om natten, draugr i gravhøje, og jarlen i hans ringborg som Trelleborg."
+      "en": "Longships with a dragon on the prow, knarrs and færings that sail by the wind, painted round shields that really block, warriors and shieldmaidens to hire with hacksilver, raiders and berserkers who come ashore at night, draugr in burial mounds, the Jarl in his ring fortress – and Odin, Thor and Idun at the roots of Yggdrasil, frost and fire giants, Fenrir to bind with Gleipnir, the Midgard Serpent, Mjölnir and Thor's flying goat chariot.",
+      "da": "Langskibe med drage i stævnen, knarrer og færinger, der sejler for vinden, malede rundskjolde, der virkelig parerer, krigere og skjoldmøer at hyre for hugsølv, plyndrere og bersærker, der går i land om natten, draugr i gravhøje, jarlen i hans ringborg – og Odin, Thor og Idun ved Yggdrasils rødder, rimtusser og ildjætter, Fenrisulven, der kan bindes med Gleipner, Midgårdsormen, Mjølner og Thors flyvende bukkevogn."
     },
     "highlights": {
-      "en": ["Longships", "Shields that block", "Ring fortresses"],
-      "da": ["Langskibe", "Skjolde, der parerer", "Ringborge"]
+      "en": ["Longships", "Norse gods", "Yggdrasil"],
+      "da": ["Langskibe", "Nordiske guder", "Yggdrasil"]
     },
     "theme": ["#16263e", "#a8161c"],
     "site": true,
