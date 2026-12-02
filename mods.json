@@ -308,8 +308,8 @@
     "icon": "img/mechatronics.png",
     "name": { "en": "Mechatronics", "da": "Mekatronik" },
     "summary": {
-      "en": "Hinges, turntables and linear actuators that move whatever you build: drawbridges, lifts, secret doors, windmills. Run them with redstone, controllers, sensors and remotes, ride along on moving parts, or start from eight ready-made kits: a shark that bites, a drawbridge, a swing bridge, an elevator, a windmill, a carousel, a flapping dragon and a secret vault.",
-      "da": "Hængsler, drejeskiver og lineære aktuatorer, der flytter det, du bygger: vindebroer, elevatorer, hemmelige døre, vindmøller. Styr dem med redstone, styreenheder, sensorer og fjernbetjeninger, kør med på de bevægelige dele, eller start med otte færdige byggesæt: en haj, der bider, en vindebro, en svingbro, en elevator, en vindmølle, en karrusel, en baskende drage og en hemmelig boks."
+      "en": "Hinges, turntables and linear actuators that move whatever you build: drawbridges, lifts, secret doors, windmills. Run them with redstone, controllers, sensors and remotes, ride along on moving parts, or start from eight ready-made kits: a shark that bites, a drawbridge, a swing bridge, an elevator, a windmill, a carousel, a flapping dragon and a secret vault. Plus the Muncher Helmet: eat blocks, and the more you eat, the better you get.",
+      "da": "Hængsler, drejeskiver og lineære aktuatorer, der flytter det, du bygger: vindebroer, elevatorer, hemmelige døre, vindmøller. Styr dem med redstone, styreenheder, sensorer og fjernbetjeninger, kør med på de bevægelige dele, eller start med otte færdige byggesæt: en haj, der bider, en vindebro, en svingbro, en elevator, en vindmølle, en karrusel, en baskende drage og en hemmelig boks. Og Grovæder-hjelmen: spis blokke, og jo mere du spiser, jo bedre bliver du."
     },
     "highlights": {
       "en": ["Blocks that move", "Controllers & sensors", "8 ready-made kits"],
