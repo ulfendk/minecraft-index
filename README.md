@@ -27,6 +27,7 @@ The index of our Minecraft add-ons and mods: **https://ulfendk.github.io/minecra
 | Vikings | [minecraft-vikings](https://github.com/ulfendk/minecraft-vikings) |
 | Knights & Castles | [minecraft-medieval](https://github.com/ulfendk/minecraft-medieval) |
 | Home Sweet Home | [minecraft-home-appliances](https://github.com/ulfendk/minecraft-home-appliances) |
+| Ancient Egypt | [minecraft-ancient-egypt](https://github.com/ulfendk/minecraft-ancient-egypt) |
 
 ## Adding a mod
 1. Add an entry to `mods.json` (name, summary and highlights in English and Danish, the repo, a banner gradient, and whether the mod has its own Pages site yet).

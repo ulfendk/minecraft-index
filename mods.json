@@ -382,5 +382,21 @@
     "theme": ["#6a3e72", "#d8845a"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-ancient-egypt",
+    "icon": "img/ancient-egypt.png",
+    "name": { "en": "Ancient Egypt", "da": "Det gamle Egypten" },
+    "summary": {
+      "en": "Pyramids built of great stone blocks, the Sphinx with a secret chamber under its paws, hidden tombs under the sand, walls of hieroglyphs, mummies and tomb robbers, Medjay guards to hire, the Pharaoh, caravan camels and war chariots, the felucca and the golden royal barge on the Nile, crowns and khopeshes – and Ra, Anubis and Bastet at the Sun Temple, Ammit to bind with the Chain of Ma'at and Apophis, the serpent of chaos.",
+      "da": "Pyramider af store stenblokke, sfinksen med et hemmeligt kammer under poterne, skjulte grave under sandet, vægge af hieroglyffer, mumier og gravrøvere, medjay-vagter at hyre, faraoen, karavanekameler og stridsvogne, feluken og den gyldne kongebåd på Nilen, kroner og khopesher – og Ra, Anubis og Bastet i Soltemplet, Ammit, der kan bindes med Maats kæde, og Apofis, kaosslangen."
+    },
+    "highlights": {
+      "en": ["Pyramids", "Hidden tombs", "Egyptian gods"],
+      "da": ["Pyramider", "Skjulte grave", "Egyptiske guder"]
+    },
+    "theme": ["#1f3f8a", "#c9a227"],
+    "site": true,
+    "danish": true
   }
 ]
