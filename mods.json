@@ -366,5 +366,21 @@
     "theme": ["#2a48a8", "#c8961e"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-home-appliances",
+    "icon": "img/home.png",
+    "name": { "en": "Home Sweet Home", "da": "Hjem, kære hjem" },
+    "summary": {
+      "en": "A fridge and a freezer to keep things in, a microwave, a stove, a toaster and a coffee machine that really cook, a gumball machine and a slush ice maker, sofas in eight colours that join up, armchairs, a TV, lamps, a grandfather clock that strikes the hour, a wardrobe, a toilet, a bathtub and a washing machine.",
+      "da": "Et køleskab og en fryser at have ting i, en mikrobølgeovn, et komfur, en brødrister og en kaffemaskine, der virkelig laver mad, en tyggegummiautomat og en slushicemaskine, sofaer i otte farver, der kan stilles sammen, lænestole, et fjernsyn, lamper, et bornholmerur, der slår timerne, et klædeskab, et toilet, et badekar og en vaskemaskine."
+    },
+    "highlights": {
+      "en": ["39 pieces", "Working appliances", "Sit on sofas"],
+      "da": ["39 møbler", "Apparater der virker", "Sid i sofaen"]
+    },
+    "theme": ["#6a3e72", "#d8845a"],
+    "site": true,
+    "danish": true
   }
 ]
