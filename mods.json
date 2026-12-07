@@ -398,5 +398,21 @@
     "theme": ["#1f3f8a", "#c9a227"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-africa",
+    "icon": "img/africa.png",
+    "name": { "en": "Africa", "da": "Afrika" },
+    "summary": {
+      "en": "The African savanna: Maasai villages of round thatched huts inside a thorn boma, long-horned Ankole cattle and goats to tame, milk and call with a Herder's Staff, Maasai warriors to hire with beads and the Elder who trades – elephants, Cape buffalo, rhinos, hippos, giraffes, zebras and wildebeest, and the lions, leopards, cheetahs, hyenas, crocodiles and poachers that hunt them. Spears, simis, painted Maasai shields, the lion-mane headdress, dugout canoes, dhows and the ox cart.",
+      "da": "Den afrikanske savanne: masai-landsbyer af runde stråtækte hytter bag et tornehegn, langhornet ankolekvæg og geder at tæmme, malke og kalde på med en hyrdestav, masaikrigere at hyre for perler og den ældste, der bytter – elefanter, kafferbøfler, næsehorn, flodheste, giraffer, zebraer og gnuer, og løverne, leoparderne, geparderne, hyænerne, krokodillerne og krybskytterne, der jager dem. Spyd, simier, malede masaiskjolde, løvemanke-hovedpynten, udhulede kanoer, dhows og oksekærren."
+    },
+    "highlights": {
+      "en": ["Maasai villages", "Cattle herding", "Big game & predators"],
+      "da": ["Masai-landsbyer", "Kvæg at vogte", "Storvildt & rovdyr"]
+    },
+    "theme": ["#a8402a", "#e8b04a"],
+    "site": true,
+    "danish": true
   }
 ]
