@@ -420,12 +420,12 @@
     "icon": "img/military.png",
     "name": { "en": "Military", "da": "Militær" },
     "summary": {
-      "en": "A fighter jet, a Chinook, a recon drone you fly through its camera, a tank, a jeep, a field cannon and an anti-aircraft gun. Camouflage helmets and uniforms in woodland, desert and snow, parachutes, and defences: barbed wire, sandbags, concrete barriers, tank traps, camouflage nets and a searchlight. No more violent than Minecraft itself: shells hit like an arrow and never break blocks.",
-      "da": "Et jagerfly, en Chinook, en rekognosceringsdrone, du flyver gennem dens kamera, en kampvogn, en jeep, en feltkanon og en luftværnskanon. Camouflagehjelme og -uniformer i skov, ørken og sne, faldskærme og forsvar: pigtråd, sandsække, betonbarrierer, kampvognsspærringer, camouflagenet og en projektør. Ikke mere voldsomt end Minecraft selv: granater rammer som en pil og ødelægger aldrig blokke."
+      "en": "A fighter jet, a Chinook, a recon drone you fly through its camera, a tank, a jeep, a field cannon and an anti-aircraft gun, and your own squad of soldiers, paratroopers and frogmen. Camouflage helmets and uniforms in woodland, desert and snow, parachutes, and defences: barbed wire, sandbags, concrete barriers, tank traps, camouflage nets and a searchlight. No more violent than Minecraft itself: shells hit like an arrow and never break blocks.",
+      "da": "Et jagerfly, en Chinook, en rekognosceringsdrone, du flyver gennem dens kamera, en kampvogn, en jeep, en feltkanon og en luftværnskanon, og din egen deling af soldater, faldskærmssoldater og frømænd. Camouflagehjelme og -uniformer i skov, ørken og sne, faldskærme og forsvar: pigtråd, sandsække, betonbarrierer, kampvognsspærringer, camouflagenet og en projektør. Ikke mere voldsomt end Minecraft selv: granater rammer som en pil og ødelægger aldrig blokke."
     },
     "highlights": {
-      "en": ["Jets & Chinook", "Tanks & cannons", "Drone camera"],
-      "da": ["Jagerfly & Chinook", "Kampvogne & kanoner", "Dronekamera"]
+      "en": ["Jets & Chinook", "Tanks & your squad", "Drone camera"],
+      "da": ["Jagerfly & Chinook", "Kampvogne & din deling", "Dronekamera"]
     },
     "theme": ["#2e3a1c", "#6f7f42"],
     "site": true,
