@@ -30,6 +30,7 @@ The index of our Minecraft add-ons and mods: **https://ulfendk.github.io/minecra
 | Ancient Egypt | [minecraft-ancient-egypt](https://github.com/ulfendk/minecraft-ancient-egypt) |
 | Africa | [minecraft-africa](https://github.com/ulfendk/minecraft-africa) |
 | Military | [minecraft-military](https://github.com/ulfendk/minecraft-military) |
+| RC Cars | [minecraft-rccars](https://github.com/ulfendk/minecraft-rccars) |
 
 ## Adding a mod
 1. Add an entry to `mods.json` (name, summary and highlights in English and Danish, the repo, a banner gradient, and whether the mod has its own Pages site yet).

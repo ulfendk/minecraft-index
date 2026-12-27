@@ -430,5 +430,21 @@
     "theme": ["#2e3a1c", "#6f7f42"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-rccars",
+    "icon": "img/rccars.png",
+    "name": { "en": "RC Cars", "da": "Fjernstyrede biler" },
+    "summary": {
+      "en": "Remote-controlled cars you drive from where you stand: a rock crawler, a dune buggy, a monster truck, a rally car, a touring car and a formula racer, each in four colours. Build a track from asphalt, curbs and tyre barriers, time your laps over the start/finish line, jump off ramps, loop the loop, weave through cones and chicanes – and race a friend on a slot-car track.",
+      "da": "Fjernstyrede biler, du styrer fra der, hvor du står: en klatrebil, en strandbuggy, en monstertruck, en rallybil, en standardvogn og en formelracer, hver i fire farver. Byg en bane af asfalt, kantsten og dækbarrierer, tag tid på dine omgange over start/mål-stregen, hop fra ramper, kør i loop, sno dig gennem kegler og chikaner – og kør ræs mod en ven på en racerbane."
+    },
+    "highlights": {
+      "en": ["Off-road & track cars", "Ramps & a loop", "Slot-car racing"],
+      "da": ["Terræn- & banebiler", "Ramper & loop", "Racerbane"]
+    },
+    "theme": ["#2b2d31", "#c8102e"],
+    "site": true,
+    "danish": true
   }
 ]
