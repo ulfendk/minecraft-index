@@ -21,6 +21,10 @@ const STRINGS = {
     editions: 'Bedrock + Java',
     other: 'Dansk',
     otherHref: 'da/',
+    serverTitle: 'Play together on a server',
+    server: 'Run a Bedrock server with all our mods already installed, with Docker or Arcane. Pick the mods you want and get the files to start it.',
+    serverLink: 'Make your server',
+    serverHref: 'https://ulfendk.github.io/minecraft-server-with-mods/',
     upgradeTitle: 'Upgrading to a new version',
     upgrade: 'On Bedrock, open the new <em>.mcaddon</em> file and Minecraft replaces the old version. If the old one keeps running, delete it under <em>Settings → Storage</em> (both <em>Resource Packs</em> and <em>Behavior Packs</em>), open the new file again and check that the packs are turned on in the world’s <em>Edit</em> screen. On Java Edition, swap the old jar in your <em>mods</em> folder for the new one. Each add-on’s page has the details.',
     footer: 'Made with code. Not affiliated with Mojang or Microsoft.',
@@ -38,6 +42,10 @@ const STRINGS = {
     editions: 'Bedrock + Java',
     other: 'English',
     otherHref: '../',
+    serverTitle: 'Spil sammen på en server',
+    server: 'Kør en Bedrock-server, hvor alle vores mods allerede er installeret, med Docker eller Arcane. Vælg de mods, I vil have, og få filerne til at starte den.',
+    serverLink: 'Lav jeres server',
+    serverHref: 'https://ulfendk.github.io/minecraft-server-with-mods/da/',
     upgradeTitle: 'Opdatering til en ny version',
     upgrade: 'På Bedrock åbner du den nye <em>.mcaddon</em>-fil, så erstatter Minecraft den gamle version. Hvis den gamle stadig kører, så slet den under <em>Indstillinger → Lagerplads</em> (både <em>Ressourcepakker</em> og <em>Adfærdspakker</em>), åbn den nye fil igen, og tjek, at pakkerne er slået til, når du redigerer verdenen. På Java Edition skifter du den gamle jar i <em>mods</em>-mappen ud med den nye. Hver add-ons side har detaljerne.',
     footer: 'Lavet med kode. Ikke tilknyttet Mojang eller Microsoft.',
@@ -166,6 +174,7 @@ main { padding: 40px 0 24px; }
 .upgrade { margin-top: 36px; max-width: 72ch; }
 .upgrade h2 { font-size: 1.4rem; margin: 0 0 8px; }
 .upgrade p { margin: 0; color: var(--muted); }
+.upgrade p.cta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
 footer { color: var(--muted); font-size: .9rem; padding: 24px 0 40px; }
 .reload { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; cursor: pointer; vertical-align: middle; }
 .reload:hover, .reload:focus-visible { background: rgb(255 255 255 / .12); }
@@ -186,6 +195,11 @@ footer { color: var(--muted); font-size: .9rem; padding: 24px 0 40px; }
 <main class="wrap">
   <div class="grid">${mods.map((m, i) => card(m, tags[i], lang)).join('')}
   </div>
+  <section class="upgrade" id="server">
+    <h2>${esc(t.serverTitle)}</h2>
+    <p>${esc(t.server)}</p>
+    <p class="cta"><a class="btn" href="${esc(t.serverHref)}">${esc(t.serverLink)}</a> <a class="btn ghost" href="https://github.com/ulfendk/minecraft-server-with-mods">${esc(t.source)}</a></p>
+  </section>
   <section class="upgrade" id="upgrade">
     <h2>${esc(t.upgradeTitle)}</h2>
     <p>${t.upgrade}</p>

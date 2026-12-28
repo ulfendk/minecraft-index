@@ -32,6 +32,10 @@ The index of our Minecraft add-ons and mods: **https://ulfendk.github.io/minecra
 | Military | [minecraft-military](https://github.com/ulfendk/minecraft-military) |
 | RC Cars | [minecraft-rccars](https://github.com/ulfendk/minecraft-rccars) |
 
+## Server
+
+[minecraft-server-with-mods](https://github.com/ulfendk/minecraft-server-with-mods) is a Bedrock server image with every mod in `mods.json`, rebuilt daily, with a server generator on its site: **https://ulfendk.github.io/minecraft-server-with-mods/**. A new mod in `mods.json` is picked up by the next image build.
+
 ## Adding a mod
 1. Add an entry to `mods.json` (name, summary and highlights in English and Danish, the repo, a banner gradient, and whether the mod has its own Pages site yet).
 2. Put its 256×256 pack icon in `img/`.
