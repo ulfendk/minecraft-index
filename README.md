@@ -31,6 +31,7 @@ The index of our Minecraft add-ons and mods: **https://ulfendk.github.io/minecra
 | Africa | [minecraft-africa](https://github.com/ulfendk/minecraft-africa) |
 | Military | [minecraft-military](https://github.com/ulfendk/minecraft-military) |
 | RC Cars | [minecraft-rccars](https://github.com/ulfendk/minecraft-rccars) |
+| Street Food | [minecraft-foods](https://github.com/ulfendk/minecraft-foods) |
 
 ## Server
 

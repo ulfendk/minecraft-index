@@ -446,5 +446,21 @@
     "theme": ["#2b2d31", "#c8102e"],
     "site": true,
     "danish": true
+  },
+  {
+    "repo": "ulfendk/minecraft-foods",
+    "icon": "img/foods.png",
+    "name": { "en": "Street Food", "da": "Gademad" },
+    "summary": {
+      "en": "Food to explore: find wild tomatoes, corn, chilies, beans, rice, strawberries and vanilla out in the world, cook on a crepe griddle, a tortilla comal, a deep fryer and an ice cream machine, and make crepes, ice cream cones, burgers, fries, milkshakes, burritos and tacos. Open a food stand where other players buy your food with Food Coins – and collect a stamp in your Food Passport for every food you taste.",
+      "da": "Mad at gå på opdagelse i: find vilde tomater, majs, chilier, bønner, ris, jordbær og vanilje ude i verden, lav mad på en pandekageplade, en tortilla-comal, en frituregryde og en ismaskine, og lav pandekager, isvafler, burgere, pomfritter, milkshakes, burritos og tacos. Åbn en madbod, hvor andre spillere køber din mad for madmønter – og saml et stempel i dit madpas for hver ret, du smager."
+    },
+    "highlights": {
+      "en": ["Wild crops", "Crepes, burgers & burritos", "Your own food stand"],
+      "da": ["Vilde afgrøder", "Pandekager, burgere & burritos", "Din egen madbod"]
+    },
+    "theme": ["#c2361f", "#f2b33d"],
+    "site": true,
+    "danish": true
   }
 ]
