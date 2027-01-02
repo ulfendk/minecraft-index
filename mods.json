@@ -20,8 +20,8 @@
     "icon": "img/safari-animals.png",
     "name": { "en": "Safari Animals", "da": "Safaridyr" },
     "summary": {
-      "en": "57 animals and 12 insects from the savanna, the jungle, the Amazon and the mountains: lions, elephants, giraffes, rhinos, jaguars, snow leopards, bears, bighorn sheep, yaks, musk oxen, bison, aurochs, gaurs, anacondas, king cobras, black mambas, piranhas, butterflies, fireflies and hornet swarms, with a food web, herds and stone age weapons. Go on safari with Realistic Hunting.",
-      "da": "57 dyr og 12 insekter fra savannen, junglen, Amazonas og bjergene: løver, elefanter, giraffer, næsehorn, jaguarer, sneleoparder, bjørne, tykhornsfår, yakker, moskusokser, bisoner, urokser, gaurer, anakondaer, kongekobraer, sorte mambaer, piratfisk, sommerfugle, ildfluer og gedehamsesværme, med fødekæde, flokke og stenaldervåben. Tag på safari med Realistisk jagt."
+      "en": "57 animals and 12 insects from the savanna, the jungle, the Amazon and the mountains: lions, elephants, giraffes, rhinos, jaguars, snow leopards, bears, bighorn sheep, yaks, musk oxen, bison, aurochs, gaurs, anacondas, king cobras, black mambas, piranhas, butterflies, fireflies and hornet swarms (catch insects with a net), with a food web, herds and stone age weapons. Go on safari with Realistic Hunting.",
+      "da": "57 dyr og 12 insekter fra savannen, junglen, Amazonas og bjergene: løver, elefanter, giraffer, næsehorn, jaguarer, sneleoparder, bjørne, tykhornsfår, yakker, moskusokser, bisoner, urokser, gaurer, anakondaer, kongekobraer, sorte mambaer, piratfisk, sommerfugle, ildfluer og gedehamsesværme (fang insekter med et net), med fødekæde, flokke og stenaldervåben. Tag på safari med Realistisk jagt."
     },
     "highlights": {
       "en": ["57 animals", "12 insects", "Food web"],
@@ -372,12 +372,12 @@
     "icon": "img/home.png",
     "name": { "en": "Home Sweet Home", "da": "Hjem, kære hjem" },
     "summary": {
-      "en": "A fridge and a freezer to keep things in, a microwave, a stove, a toaster and a coffee machine that really cook, a gumball machine and a slush ice maker, sofas in eight colours that join up, armchairs, a TV, lamps, a grandfather clock that strikes the hour, a wardrobe, a toilet, a bathtub and a washing machine.",
-      "da": "Et køleskab og en fryser at have ting i, en mikrobølgeovn, et komfur, en brødrister og en kaffemaskine, der virkelig laver mad, en tyggegummiautomat og en slushicemaskine, sofaer i otte farver, der kan stilles sammen, lænestole, et fjernsyn, lamper, et bornholmerur, der slår timerne, et klædeskab, et toilet, et badekar og en vaskemaskine."
+      "en": "A fridge and a freezer to keep things in, a microwave, a stove, a toaster and a coffee machine that really cook, a gumball machine and a slush ice maker, sofas in eight colours that join up, armchairs, a TV, lamps, a grandfather clock that strikes the hour, a wardrobe, a toilet, a bathtub, a washing machine, and an aquarium, a terrarium and an insect terrarium for pets (with Safari Animals, for its fish, reptiles and insects too).",
+      "da": "Et køleskab og en fryser at have ting i, en mikrobølgeovn, et komfur, en brødrister og en kaffemaskine, der virkelig laver mad, en tyggegummiautomat og en slushicemaskine, sofaer i otte farver, der kan stilles sammen, lænestole, et fjernsyn, lamper, et bornholmerur, der slår timerne, et klædeskab, et toilet, et badekar, en vaskemaskine samt et akvarium, et terrarium og et insektterrarium til kæledyr (med Safaridyr også til dens fisk, krybdyr og insekter)."
     },
     "highlights": {
-      "en": ["39 pieces", "Working appliances", "Sit on sofas"],
-      "da": ["39 møbler", "Apparater der virker", "Sid i sofaen"]
+      "en": ["42 pieces", "Working appliances", "Sit on sofas"],
+      "da": ["42 møbler", "Apparater der virker", "Sid i sofaen"]
     },
     "theme": ["#6a3e72", "#d8845a"],
     "site": true,
